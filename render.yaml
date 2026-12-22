@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mk-deggust-cardapio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
